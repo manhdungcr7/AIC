@@ -1,0 +1,58 @@
+Microsoft Windows [Version 10.0.26100.4946]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\Lenovo>psql -U postgres
+psql (17.6)
+WARNING: Console code page (437) differs from Windows code page (1252)
+         8-bit characters might not work correctly. See psql reference
+         page "Notes for Windows users" for details.
+Type "help" for help.
+
+postgres=# CREATE DATABASE kis_db;
+CREATE DATABASE
+postgres=# \c kis_db
+You are now connected to database "kis_db" as user "postgres".
+kis_db=# CREATE TABLE videos (
+kis_db(#     id SERIAL PRIMARY KEY,
+kis_db(#     video_code VARCHAR(20) UNIQUE NOT NULL,   -- Ví dụ: L21_V001
+kis_db(#     video_set VARCHAR(10),                    -- Ví dụ: L21
+kis_db(#     file_path TEXT,                           -- Đường dẫn tới video: D:\data\Videos_L21\video\L21_V001.mp4
+kis_db(#     title TEXT,
+kis_db(#     description TEXT,
+kis_db(#     author TEXT,
+kis_db(#     channel_id TEXT,
+kis_db(#     channel_url TEXT,
+kis_db(#     publish_date DATE,
+kis_db(#     keywords TEXT[],                          -- Mảng keyword
+kis_db(#     length INTEGER,                           -- Thời lượng (giây)
+kis_db(#     thumbnail_url TEXT,
+kis_db(#     watch_url TEXT
+kis_db(# );
+CREATE TABLE
+kis_db=# CREATE TABLE keyframes (
+kis_db(#     id SERIAL PRIMARY KEY,
+kis_db(#     video_id INT REFERENCES videos(id) ON DELETE CASCADE,
+kis_db(#     keyframe_index INT,           -- n trong file csv (1,2,3,…)
+kis_db(#     pts_time FLOAT,               -- thời gian pts_time
+kis_db(#     fps FLOAT,
+kis_db(#     frame_idx INT,                -- frame_idx trong file csv + 1
+kis_db(#     file_path TEXT                -- Đường dẫn keyframe: D:\data\Keyframes_L21\keyframes\L21_V001\001.jpg
+kis_db(# );
+CREATE TABLE
+kis_db=# CREATE TABLE objects (
+kis_db(#     id SERIAL PRIMARY KEY,
+kis_db(#     keyframe_id INT REFERENCES keyframes(id) ON DELETE CASCADE,
+kis_db(#     detection_scores FLOAT[],             -- Mảng confidence score
+kis_db(#     detection_class_names TEXT[],         -- Mảng /m/xxxxx
+kis_db(#     detection_class_entities TEXT[],      -- Mảng tên đối tượng
+kis_db(#     detection_boxes TEXT[],               -- Mảng bounding boxes dạng chuỗi "[ymin,xmin,ymax,xmax]"
+kis_db(#     detection_class_labels INT[]          -- Mảng numeric labels
+kis_db(# );
+CREATE TABLE
+kis_db=# CREATE TABLE clip_features (
+kis_db(#     id SERIAL PRIMARY KEY,
+kis_db(#     keyframe_id INT REFERENCES keyframes(id) ON DELETE CASCADE,
+kis_db(#     vector_index INT                      -- Vị trí dòng trong file npy (bắt đầu từ 1)
+kis_db(# );
+CREATE TABLE
+kis_db=#

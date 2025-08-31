@@ -1,0 +1,2338 @@
+[
+  {
+    "en": "Accordion",
+    "vi": "Accordion"
+  },
+  {
+    "en": "Adhesive tape",
+    "vi": "Băng dính"
+  },
+  {
+    "en": "Aircraft",
+    "vi": "Phi cơ"
+  },
+  {
+    "en": "Airplane",
+    "vi": "Máy bay"
+  },
+  {
+    "en": "Alarm clock",
+    "vi": "Đồng hồ báo thức"
+  },
+  {
+    "en": "Alpaca",
+    "vi": "Alpaca"
+  },
+  {
+    "en": "Ambulance",
+    "vi": "Xe cứu thương"
+  },
+  {
+    "en": "Animal",
+    "vi": "Động vật"
+  },
+  {
+    "en": "Ant",
+    "vi": "Kiến"
+  },
+  {
+    "en": "Antelope",
+    "vi": "Linh dương"
+  },
+  {
+    "en": "Apple",
+    "vi": "Quả táo"
+  },
+  {
+    "en": "Armadillo",
+    "vi": "Armadillo"
+  },
+  {
+    "en": "Artichoke",
+    "vi": "Atisô"
+  },
+  {
+    "en": "Asparagus",
+    "vi": "Măng tây"
+  },
+  {
+    "en": "Auto part",
+    "vi": "Phần tự động"
+  },
+  {
+    "en": "Axe",
+    "vi": "Rìu"
+  },
+  {
+    "en": "Backpack",
+    "vi": "Balo"
+  },
+  {
+    "en": "Bagel",
+    "vi": "Bagel"
+  },
+  {
+    "en": "Baked goods",
+    "vi": "Đồ nướng"
+  },
+  {
+    "en": "Balance beam",
+    "vi": "Cân bằng chùm tia"
+  },
+  {
+    "en": "Ball",
+    "vi": "Quả bóng"
+  },
+  {
+    "en": "Balloon",
+    "vi": "Bóng bay"
+  },
+  {
+    "en": "Banana",
+    "vi": "Chuối"
+  },
+  {
+    "en": "Band-aid",
+    "vi": "Band-Aid"
+  },
+  {
+    "en": "Banjo",
+    "vi": "Banjo"
+  },
+  {
+    "en": "Barge",
+    "vi": "Sà lan"
+  },
+  {
+    "en": "Barrel",
+    "vi": "Thùng"
+  },
+  {
+    "en": "Baseball bat",
+    "vi": "Cây gậy bóng chày"
+  },
+  {
+    "en": "Baseball glove",
+    "vi": "Găng tay bóng chày"
+  },
+  {
+    "en": "Bat",
+    "vi": "Dơi"
+  },
+  {
+    "en": "Bathroom accessory",
+    "vi": "Phụ kiện phòng tắm"
+  },
+  {
+    "en": "Bathroom cabinet",
+    "vi": "Tủ phòng tắm"
+  },
+  {
+    "en": "Bathtub",
+    "vi": "Bồn tắm"
+  },
+  {
+    "en": "Beaker",
+    "vi": "Cốc"
+  },
+  {
+    "en": "Bear",
+    "vi": "Con gấu"
+  },
+  {
+    "en": "Bed",
+    "vi": "Giường"
+  },
+  {
+    "en": "Bee",
+    "vi": "Con ong"
+  },
+  {
+    "en": "Beehive",
+    "vi": "Tổ ong"
+  },
+  {
+    "en": "Beer",
+    "vi": "Bia"
+  },
+  {
+    "en": "Beetle",
+    "vi": "Bọ cánh cứng"
+  },
+  {
+    "en": "Bell pepper",
+    "vi": "Chuông tiêu"
+  },
+  {
+    "en": "Belt",
+    "vi": "Thắt lưng"
+  },
+  {
+    "en": "Bench",
+    "vi": "Băng ghế"
+  },
+  {
+    "en": "Bicycle",
+    "vi": "Xe đạp"
+  },
+  {
+    "en": "Bicycle helmet",
+    "vi": "Mũ bảo hiểm xe đạp"
+  },
+  {
+    "en": "Bicycle wheel",
+    "vi": "Bánh xe đạp"
+  },
+  {
+    "en": "Bidet",
+    "vi": "BIDET"
+  },
+  {
+    "en": "Billboard",
+    "vi": "Bảng quảng cáo"
+  },
+  {
+    "en": "Billiard table",
+    "vi": "Bàn bi -a"
+  },
+  {
+    "en": "Binoculars",
+    "vi": "Ống nhòm"
+  },
+  {
+    "en": "Bird",
+    "vi": "Chim"
+  },
+  {
+    "en": "Blender",
+    "vi": "Máy xay sinh tố"
+  },
+  {
+    "en": "Blue jay",
+    "vi": "Màu xanh jay"
+  },
+  {
+    "en": "Boat",
+    "vi": "Thuyền"
+  },
+  {
+    "en": "Book",
+    "vi": "Sách"
+  },
+  {
+    "en": "Bookcase",
+    "vi": "Tủ sách"
+  },
+  {
+    "en": "Boot",
+    "vi": "Khởi động"
+  },
+  {
+    "en": "Bottle",
+    "vi": "Cái chai"
+  },
+  {
+    "en": "Bow and arrow",
+    "vi": "Cung và mũi tên"
+  },
+  {
+    "en": "Bowl",
+    "vi": "Cái bát"
+  },
+  {
+    "en": "Bowling equipment",
+    "vi": "Thiết bị bowling"
+  },
+  {
+    "en": "Box",
+    "vi": "Hộp"
+  },
+  {
+    "en": "Boy",
+    "vi": "Con trai"
+  },
+  {
+    "en": "Brassiere",
+    "vi": "Brassiere"
+  },
+  {
+    "en": "Bread",
+    "vi": "Bánh mỳ"
+  },
+  {
+    "en": "Briefcase",
+    "vi": "Cặp"
+  },
+  {
+    "en": "Broccoli",
+    "vi": "Bông cải xanh"
+  },
+  {
+    "en": "Bronze sculpture",
+    "vi": "Điêu khắc bằng đồng"
+  },
+  {
+    "en": "Brown bear",
+    "vi": "Gấu nâu"
+  },
+  {
+    "en": "Building",
+    "vi": "Xây dựng"
+  },
+  {
+    "en": "Bull",
+    "vi": "Bull"
+  },
+  {
+    "en": "Burrito",
+    "vi": "Burrito"
+  },
+  {
+    "en": "Bus",
+    "vi": "Xe buýt"
+  },
+  {
+    "en": "Bust",
+    "vi": "Bật ra"
+  },
+  {
+    "en": "Butterfly",
+    "vi": "Bươm bướm"
+  },
+  {
+    "en": "Cabbage",
+    "vi": "Bắp cải"
+  },
+  {
+    "en": "Cabinetry",
+    "vi": "Tủ"
+  },
+  {
+    "en": "Cake",
+    "vi": "Bánh ngọt"
+  },
+  {
+    "en": "Cake stand",
+    "vi": "Bánh đứng"
+  },
+  {
+    "en": "Calculator",
+    "vi": "Máy tính"
+  },
+  {
+    "en": "Camel",
+    "vi": "Con lạc đà"
+  },
+  {
+    "en": "Camera",
+    "vi": "Camera"
+  },
+  {
+    "en": "Can opener",
+    "vi": "Có thể mở"
+  },
+  {
+    "en": "Canary",
+    "vi": "Canary"
+  },
+  {
+    "en": "Candle",
+    "vi": "Nến"
+  },
+  {
+    "en": "Candy",
+    "vi": "Kẹo"
+  },
+  {
+    "en": "Cannon",
+    "vi": "Đại bác"
+  },
+  {
+    "en": "Canoe",
+    "vi": "Xuồng"
+  },
+  {
+    "en": "Cantaloupe",
+    "vi": "Cantaloupe"
+  },
+  {
+    "en": "Car",
+    "vi": "Xe hơi"
+  },
+  {
+    "en": "Carnivore",
+    "vi": "Động vật ăn thịt"
+  },
+  {
+    "en": "Carrot",
+    "vi": "Cà rốt"
+  },
+  {
+    "en": "Cart",
+    "vi": "Xe đẩy"
+  },
+  {
+    "en": "Cassette deck",
+    "vi": "Boong băng cassette"
+  },
+  {
+    "en": "Castle",
+    "vi": "Lâu đài"
+  },
+  {
+    "en": "Cat",
+    "vi": "Con mèo"
+  },
+  {
+    "en": "Cat furniture",
+    "vi": "Nội thất mèo"
+  },
+  {
+    "en": "Caterpillar",
+    "vi": "Sâu bướm"
+  },
+  {
+    "en": "Cattle",
+    "vi": "Gia súc"
+  },
+  {
+    "en": "Ceiling fan",
+    "vi": "Quạt trần"
+  },
+  {
+    "en": "Cello",
+    "vi": "Cello"
+  },
+  {
+    "en": "Centipede",
+    "vi": "Rết"
+  },
+  {
+    "en": "Chainsaw",
+    "vi": "Cưa máy"
+  },
+  {
+    "en": "Chair",
+    "vi": "Chủ tịch"
+  },
+  {
+    "en": "Cheese",
+    "vi": "Phô mai"
+  },
+  {
+    "en": "Cheetah",
+    "vi": "Cheetah"
+  },
+  {
+    "en": "Chest of drawers",
+    "vi": "Ngực của ngăn kéo"
+  },
+  {
+    "en": "Chicken",
+    "vi": "Thịt gà"
+  },
+  {
+    "en": "Chisel",
+    "vi": "Cái đục"
+  },
+  {
+    "en": "Chopsticks",
+    "vi": "Đũa"
+  },
+  {
+    "en": "Christmas tree",
+    "vi": "Cây Giáng sinh"
+  },
+  {
+    "en": "Clock",
+    "vi": "Cái đồng hồ"
+  },
+  {
+    "en": "Closet",
+    "vi": "Buồng nhỏ"
+  },
+  {
+    "en": "Clothing",
+    "vi": "Quần áo"
+  },
+  {
+    "en": "Coat",
+    "vi": "Áo choàng"
+  },
+  {
+    "en": "Cocktail",
+    "vi": "Cocktail"
+  },
+  {
+    "en": "Cocktail shaker",
+    "vi": "Shaker cocktail"
+  },
+  {
+    "en": "Coconut",
+    "vi": "Dừa"
+  },
+  {
+    "en": "Coffee",
+    "vi": "Cà phê"
+  },
+  {
+    "en": "Coffee cup",
+    "vi": "Tách cà phê"
+  },
+  {
+    "en": "Coffee table",
+    "vi": "Bàn cà phê"
+  },
+  {
+    "en": "Coffeemaker",
+    "vi": "Máy pha cà phê"
+  },
+  {
+    "en": "Coin",
+    "vi": "Tiền xu"
+  },
+  {
+    "en": "Common fig",
+    "vi": "Hình phổ biến"
+  },
+  {
+    "en": "Computer keyboard",
+    "vi": "Bàn phím máy tính"
+  },
+  {
+    "en": "Computer monitor",
+    "vi": "Màn hình máy tính"
+  },
+  {
+    "en": "Computer mouse",
+    "vi": "Chuột máy tính"
+  },
+  {
+    "en": "Convenience store",
+    "vi": "Cửa hàng tiện lợi"
+  },
+  {
+    "en": "Cookie",
+    "vi": "Cookie"
+  },
+  {
+    "en": "Corded phone",
+    "vi": "Điện thoại dây"
+  },
+  {
+    "en": "Cosmetics",
+    "vi": "Mỹ phẩm"
+  },
+  {
+    "en": "Couch",
+    "vi": "Đi văng"
+  },
+  {
+    "en": "Countertop",
+    "vi": "Mặt bàn"
+  },
+  {
+    "en": "Cowboy hat",
+    "vi": "Mũ cao bồi"
+  },
+  {
+    "en": "Crab",
+    "vi": "Cua"
+  },
+  {
+    "en": "Cream",
+    "vi": "Kem"
+  },
+  {
+    "en": "Cricket ball",
+    "vi": "Bóng cricket"
+  },
+  {
+    "en": "Crocodile",
+    "vi": "Cá sấu"
+  },
+  {
+    "en": "Croissant",
+    "vi": "Kánh sừng bò"
+  },
+  {
+    "en": "Crown",
+    "vi": "Vương miện"
+  },
+  {
+    "en": "Cucumber",
+    "vi": "Quả dưa chuột"
+  },
+  {
+    "en": "Cupboard",
+    "vi": "Cái tủ"
+  },
+  {
+    "en": "Curtain",
+    "vi": "Tấm màn"
+  },
+  {
+    "en": "Cutting board",
+    "vi": "Thớt"
+  },
+  {
+    "en": "Dagger",
+    "vi": "Dao găm"
+  },
+  {
+    "en": "Dairy",
+    "vi": "Sữa"
+  },
+  {
+    "en": "Deer",
+    "vi": "Con nai"
+  },
+  {
+    "en": "Desk",
+    "vi": "Bàn làm việc"
+  },
+  {
+    "en": "Dessert",
+    "vi": "Món tráng miệng"
+  },
+  {
+    "en": "Diaper",
+    "vi": "Tã"
+  },
+  {
+    "en": "Dice",
+    "vi": "Dice"
+  },
+  {
+    "en": "Digital clock",
+    "vi": "Đồng hồ kỹ thuật số"
+  },
+  {
+    "en": "Dinosaur",
+    "vi": "Khủng long"
+  },
+  {
+    "en": "Dishwasher",
+    "vi": "Máy rửa chén"
+  },
+  {
+    "en": "Dog",
+    "vi": "Chó"
+  },
+  {
+    "en": "Dog bed",
+    "vi": "Giường chó"
+  },
+  {
+    "en": "Doll",
+    "vi": "BÚP BÊ"
+  },
+  {
+    "en": "Dolphin",
+    "vi": "Cá heo"
+  },
+  {
+    "en": "Door",
+    "vi": "Cửa"
+  },
+  {
+    "en": "Door handle",
+    "vi": "Tay cầm cửa"
+  },
+  {
+    "en": "Doughnut",
+    "vi": "Bánh rán"
+  },
+  {
+    "en": "Dragonfly",
+    "vi": "Chuồn chuồn"
+  },
+  {
+    "en": "Drawer",
+    "vi": "Ngăn kéo"
+  },
+  {
+    "en": "Dress",
+    "vi": "Đầm"
+  },
+  {
+    "en": "Drill",
+    "vi": "Máy khoan"
+  },
+  {
+    "en": "Drink",
+    "vi": "Uống"
+  },
+  {
+    "en": "Drinking straw",
+    "vi": "Uống rơm"
+  },
+  {
+    "en": "Drum",
+    "vi": "Cái trống"
+  },
+  {
+    "en": "Duck",
+    "vi": "Con vịt"
+  },
+  {
+    "en": "Dumbbell",
+    "vi": "Chuông hư"
+  },
+  {
+    "en": "Eagle",
+    "vi": "Chim ưng"
+  },
+  {
+    "en": "Earrings",
+    "vi": "Hoa tai"
+  },
+  {
+    "en": "Egg",
+    "vi": "Trứng"
+  },
+  {
+    "en": "Elephant",
+    "vi": "Con voi"
+  },
+  {
+    "en": "Envelope",
+    "vi": "Phong bì"
+  },
+  {
+    "en": "Eraser",
+    "vi": "Cục tẩy"
+  },
+  {
+    "en": "Face powder",
+    "vi": "Bột mặt"
+  },
+  {
+    "en": "Falcon",
+    "vi": "Chim ưng"
+  },
+  {
+    "en": "Fashion accessory",
+    "vi": "Phụ kiện thời trang"
+  },
+  {
+    "en": "Fast food",
+    "vi": "Thức ăn nhanh"
+  },
+  {
+    "en": "Fax",
+    "vi": "Fax"
+  },
+  {
+    "en": "Fedora",
+    "vi": "Fedora"
+  },
+  {
+    "en": "Filing cabinet",
+    "vi": "Nội các hồ sơ"
+  },
+  {
+    "en": "Fire hydrant",
+    "vi": "Vòi chữa cháy"
+  },
+  {
+    "en": "Fireplace",
+    "vi": "Lò sưởi"
+  },
+  {
+    "en": "Fish",
+    "vi": "Cá"
+  },
+  {
+    "en": "Flag",
+    "vi": "Lá cờ"
+  },
+  {
+    "en": "Flashlight",
+    "vi": "Đèn pin"
+  },
+  {
+    "en": "Flower",
+    "vi": "Hoa"
+  },
+  {
+    "en": "Flowerpot",
+    "vi": "PLOTHPOT"
+  },
+  {
+    "en": "Flute",
+    "vi": "Sáo"
+  },
+  {
+    "en": "Flying disc",
+    "vi": "Đĩa bay"
+  },
+  {
+    "en": "Food",
+    "vi": "Đồ ăn"
+  },
+  {
+    "en": "Food processor",
+    "vi": "Máy chế biến thực phẩm"
+  },
+  {
+    "en": "Football",
+    "vi": "Bóng đá"
+  },
+  {
+    "en": "Football helmet",
+    "vi": "Mũ bảo hiểm bóng đá"
+  },
+  {
+    "en": "Footwear",
+    "vi": "Giày dép"
+  },
+  {
+    "en": "Fork",
+    "vi": "Cái nĩa"
+  },
+  {
+    "en": "Fountain",
+    "vi": "Đài phun nước"
+  },
+  {
+    "en": "Fox",
+    "vi": "Fox"
+  },
+  {
+    "en": "French fries",
+    "vi": "Khoai tây chiên"
+  },
+  {
+    "en": "Frog",
+    "vi": "Con ếch"
+  },
+  {
+    "en": "Fruit",
+    "vi": "Hoa quả"
+  },
+  {
+    "en": "Frying pan",
+    "vi": "Chảo rán"
+  },
+  {
+    "en": "Furniture",
+    "vi": "Nội thất"
+  },
+  {
+    "en": "Gas stove",
+    "vi": "Bếp gas"
+  },
+  {
+    "en": "Giraffe",
+    "vi": "Hươu cao cổ"
+  },
+  {
+    "en": "Girl",
+    "vi": "Con gái"
+  },
+  {
+    "en": "Glasses",
+    "vi": "Kính"
+  },
+  {
+    "en": "Glove",
+    "vi": "Găng tay"
+  },
+  {
+    "en": "Goat",
+    "vi": "Con dê"
+  },
+  {
+    "en": "Goggles",
+    "vi": "Kính bảo hộ"
+  },
+  {
+    "en": "Goldfish",
+    "vi": "Cá vàng"
+  },
+  {
+    "en": "Golf ball",
+    "vi": "Bóng golf"
+  },
+  {
+    "en": "Golf cart",
+    "vi": "Xe golf"
+  },
+  {
+    "en": "Gondola",
+    "vi": "Gondola"
+  },
+  {
+    "en": "Goose",
+    "vi": "Goose"
+  },
+  {
+    "en": "Grape",
+    "vi": "Quả nho"
+  },
+  {
+    "en": "Grapefruit",
+    "vi": "Bưởi"
+  },
+  {
+    "en": "Guacamole",
+    "vi": "Guacamole"
+  },
+  {
+    "en": "Guitar",
+    "vi": "Guitar"
+  },
+  {
+    "en": "Hair dryer",
+    "vi": "Máy sấy tóc"
+  },
+  {
+    "en": "Hamburger",
+    "vi": "Hamburger"
+  },
+  {
+    "en": "Hammer",
+    "vi": "Búa"
+  },
+  {
+    "en": "Hamster",
+    "vi": "Chuột đồng"
+  },
+  {
+    "en": "Hand dryer",
+    "vi": "Máy sấy tay"
+  },
+  {
+    "en": "Handbag",
+    "vi": "Túi xách"
+  },
+  {
+    "en": "Handgun",
+    "vi": "Súng ngắn"
+  },
+  {
+    "en": "Harbor seal",
+    "vi": "Cảng con dấu"
+  },
+  {
+    "en": "Harp",
+    "vi": "Đàn con"
+  },
+  {
+    "en": "Harpsichord",
+    "vi": "Harpsichord"
+  },
+  {
+    "en": "Hat",
+    "vi": "Mũ"
+  },
+  {
+    "en": "Headphones",
+    "vi": "Tai nghe"
+  },
+  {
+    "en": "Heater",
+    "vi": "Nóng"
+  },
+  {
+    "en": "Hedgehog",
+    "vi": "Nhím"
+  },
+  {
+    "en": "Helicopter",
+    "vi": "Trực thăng"
+  },
+  {
+    "en": "Helmet",
+    "vi": "Mũ bảo hiểm"
+  },
+  {
+    "en": "High heels",
+    "vi": "Giày cao gót"
+  },
+  {
+    "en": "Hiking equipment",
+    "vi": "Thiết bị đi bộ đường dài"
+  },
+  {
+    "en": "Hippopotamus",
+    "vi": "Hippopotamus"
+  },
+  {
+    "en": "Home appliance",
+    "vi": "Thiết bị gia dụng"
+  },
+  {
+    "en": "Honeycomb",
+    "vi": "Tổ ong"
+  },
+  {
+    "en": "Horizontal bar",
+    "vi": "Thanh ngang"
+  },
+  {
+    "en": "Horn",
+    "vi": "Sừng"
+  },
+  {
+    "en": "Horse",
+    "vi": "Ngựa"
+  },
+  {
+    "en": "Hot dog",
+    "vi": "Xúc xích"
+  },
+  {
+    "en": "House",
+    "vi": "Căn nhà"
+  },
+  {
+    "en": "Houseplant",
+    "vi": "Nơi trồng trọt"
+  },
+  {
+    "en": "Human arm",
+    "vi": "Cánh tay người"
+  },
+  {
+    "en": "Human beard",
+    "vi": "Râu người"
+  },
+  {
+    "en": "Human body",
+    "vi": "Cơ thể con người"
+  },
+  {
+    "en": "Human ear",
+    "vi": "Tai người"
+  },
+  {
+    "en": "Human eye",
+    "vi": "Mắt người"
+  },
+  {
+    "en": "Human face",
+    "vi": "Khuôn mặt con người"
+  },
+  {
+    "en": "Human foot",
+    "vi": "Chân người"
+  },
+  {
+    "en": "Human hair",
+    "vi": "Tóc người"
+  },
+  {
+    "en": "Human hand",
+    "vi": "Bàn tay con người"
+  },
+  {
+    "en": "Human head",
+    "vi": "Đầu người"
+  },
+  {
+    "en": "Human leg",
+    "vi": "Chân người"
+  },
+  {
+    "en": "Human mouth",
+    "vi": "Miệng người"
+  },
+  {
+    "en": "Human nose",
+    "vi": "Mũi con người"
+  },
+  {
+    "en": "Humidifier",
+    "vi": "Máy tạo độ ẩm"
+  },
+  {
+    "en": "Ice cream",
+    "vi": "Kem"
+  },
+  {
+    "en": "Infant bed",
+    "vi": "Giường sơ sinh"
+  },
+  {
+    "en": "Insect",
+    "vi": "Côn trùng"
+  },
+  {
+    "en": "Invertebrate",
+    "vi": "Động vật không xương sống"
+  },
+  {
+    "en": "Ipod",
+    "vi": "IPod"
+  },
+  {
+    "en": "Isopod",
+    "vi": "Isopod"
+  },
+  {
+    "en": "Jacket",
+    "vi": "Áo khoác"
+  },
+  {
+    "en": "Jacuzzi",
+    "vi": "Bể sục"
+  },
+  {
+    "en": "Jaguar",
+    "vi": "Jaguar"
+  },
+  {
+    "en": "Jeans",
+    "vi": "Quần jean"
+  },
+  {
+    "en": "Jellyfish",
+    "vi": "Sứa"
+  },
+  {
+    "en": "Jet ski",
+    "vi": "Jet Ski"
+  },
+  {
+    "en": "Jug",
+    "vi": "Jug"
+  },
+  {
+    "en": "Juice",
+    "vi": "Nước ép"
+  },
+  {
+    "en": "Kangaroo",
+    "vi": "Kangaroo"
+  },
+  {
+    "en": "Kettle",
+    "vi": "Ấm đun nước"
+  },
+  {
+    "en": "Kitchen & dining room table",
+    "vi": "Bàn bếp và phòng ăn"
+  },
+  {
+    "en": "Kitchen appliance",
+    "vi": "Thiết bị nhà bếp"
+  },
+  {
+    "en": "Kitchen knife",
+    "vi": "Dao nhà bếp"
+  },
+  {
+    "en": "Kitchen utensil",
+    "vi": "Dụng cụ nhà bếp"
+  },
+  {
+    "en": "Kite",
+    "vi": "Diều"
+  },
+  {
+    "en": "Knife",
+    "vi": "Dao"
+  },
+  {
+    "en": "Koala",
+    "vi": "Koala"
+  },
+  {
+    "en": "Ladder",
+    "vi": "Thang"
+  },
+  {
+    "en": "Ladle",
+    "vi": "Múc"
+  },
+  {
+    "en": "Ladybug",
+    "vi": "Sinh con"
+  },
+  {
+    "en": "Lamp",
+    "vi": "Đèn"
+  },
+  {
+    "en": "Land vehicle",
+    "vi": "Phương tiện đất đai"
+  },
+  {
+    "en": "Lantern",
+    "vi": "Đèn lồng"
+  },
+  {
+    "en": "Laptop",
+    "vi": "Máy tính xách tay"
+  },
+  {
+    "en": "Lavender",
+    "vi": "Hoa oải hương"
+  },
+  {
+    "en": "Lemon",
+    "vi": "Chanh vàng"
+  },
+  {
+    "en": "Leopard",
+    "vi": "Beo"
+  },
+  {
+    "en": "Lifejacket",
+    "vi": "Áo phao"
+  },
+  {
+    "en": "Light bulb",
+    "vi": "Bóng đèn"
+  },
+  {
+    "en": "Light switch",
+    "vi": "Công tắc ánh sáng"
+  },
+  {
+    "en": "Lighthouse",
+    "vi": "Ngọn hải đăng"
+  },
+  {
+    "en": "Lily",
+    "vi": "Hoa huệ"
+  },
+  {
+    "en": "Limousine",
+    "vi": "Limousine"
+  },
+  {
+    "en": "Lion",
+    "vi": "Con sư tử"
+  },
+  {
+    "en": "Lipstick",
+    "vi": "Cây son"
+  },
+  {
+    "en": "Lizard",
+    "vi": "Lizard"
+  },
+  {
+    "en": "Lobster",
+    "vi": "Tôm"
+  },
+  {
+    "en": "Loveseat",
+    "vi": "Tình yêu"
+  },
+  {
+    "en": "Luggage and bags",
+    "vi": "Hành lý và túi"
+  },
+  {
+    "en": "Lynx",
+    "vi": "Lynx"
+  },
+  {
+    "en": "Magpie",
+    "vi": "Magpie"
+  },
+  {
+    "en": "Mammal",
+    "vi": "Động vật có vú"
+  },
+  {
+    "en": "Man",
+    "vi": "Người đàn ông"
+  },
+  {
+    "en": "Mango",
+    "vi": "Quả xoài"
+  },
+  {
+    "en": "Maple",
+    "vi": "Cây phong"
+  },
+  {
+    "en": "Marine invertebrates",
+    "vi": "Động vật không xương sống biển"
+  },
+  {
+    "en": "Marine mammal",
+    "vi": "Động vật có vú biển"
+  },
+  {
+    "en": "Measuring cup",
+    "vi": "Đo Cúp"
+  },
+  {
+    "en": "Mechanical fan",
+    "vi": "Quạt cơ học"
+  },
+  {
+    "en": "Medical equipment",
+    "vi": "Thiết bị y tế"
+  },
+  {
+    "en": "Microphone",
+    "vi": "Micro"
+  },
+  {
+    "en": "Microwave oven",
+    "vi": "Lò vi sóng"
+  },
+  {
+    "en": "Milk",
+    "vi": "Sữa"
+  },
+  {
+    "en": "Miniskirt",
+    "vi": "Váy ngắn"
+  },
+  {
+    "en": "Mirror",
+    "vi": "Gương"
+  },
+  {
+    "en": "Missile",
+    "vi": "Tên lửa"
+  },
+  {
+    "en": "Mixer",
+    "vi": "Máy trộn"
+  },
+  {
+    "en": "Mixing bowl",
+    "vi": "Trộn bát"
+  },
+  {
+    "en": "Mobile phone",
+    "vi": "Điện thoại di động"
+  },
+  {
+    "en": "Monkey",
+    "vi": "Con khỉ"
+  },
+  {
+    "en": "Moths and butterflies",
+    "vi": "Bướm đêm và bướm"
+  },
+  {
+    "en": "Motorcycle",
+    "vi": "Xe máy"
+  },
+  {
+    "en": "Mouse",
+    "vi": "Chuột"
+  },
+  {
+    "en": "Muffin",
+    "vi": "Muffin"
+  },
+  {
+    "en": "Mug",
+    "vi": "Cốc"
+  },
+  {
+    "en": "Mule",
+    "vi": "Con la"
+  },
+  {
+    "en": "Mushroom",
+    "vi": "Nấm"
+  },
+  {
+    "en": "Musical instrument",
+    "vi": "Nhạc cụ"
+  },
+  {
+    "en": "Musical keyboard",
+    "vi": "Bàn phím âm nhạc"
+  },
+  {
+    "en": "Nail",
+    "vi": "Móng tay"
+  },
+  {
+    "en": "Necklace",
+    "vi": "Vòng cổ"
+  },
+  {
+    "en": "Nightstand",
+    "vi": "Đầu giường"
+  },
+  {
+    "en": "Oboe",
+    "vi": "Oboe"
+  },
+  {
+    "en": "Office building",
+    "vi": "Tòa nhà văn phòng"
+  },
+  {
+    "en": "Office supplies",
+    "vi": "Vật tư văn phòng"
+  },
+  {
+    "en": "Orange",
+    "vi": "Quả cam"
+  },
+  {
+    "en": "Organ",
+    "vi": "Cơ quan"
+  },
+  {
+    "en": "Ostrich",
+    "vi": "Đà điểu"
+  },
+  {
+    "en": "Otter",
+    "vi": "Rái cá"
+  },
+  {
+    "en": "Oven",
+    "vi": "Lò vi sóng"
+  },
+  {
+    "en": "Owl",
+    "vi": "Con cú"
+  },
+  {
+    "en": "Oyster",
+    "vi": "Oyster"
+  },
+  {
+    "en": "Paddle",
+    "vi": "Chèo"
+  },
+  {
+    "en": "Palm tree",
+    "vi": "Cây cọ"
+  },
+  {
+    "en": "Pancake",
+    "vi": "Bánh kếp"
+  },
+  {
+    "en": "Panda",
+    "vi": "Gấu trúc"
+  },
+  {
+    "en": "Paper towel",
+    "vi": "Khăn giấy"
+  },
+  {
+    "en": "Parachute",
+    "vi": "Nhảy dù"
+  },
+  {
+    "en": "Parking meter",
+    "vi": "Đồng hồ đỗ xe"
+  },
+  {
+    "en": "Parrot",
+    "vi": "Con vẹt"
+  },
+  {
+    "en": "Pasta",
+    "vi": "Mì ống"
+  },
+  {
+    "en": "Pastry",
+    "vi": "Bánh ngọt"
+  },
+  {
+    "en": "Peach",
+    "vi": "Quả đào"
+  },
+  {
+    "en": "Pear",
+    "vi": "Quả lê"
+  },
+  {
+    "en": "Pen",
+    "vi": "Cái bút"
+  },
+  {
+    "en": "Pencil case",
+    "vi": "Vỏ bút chì"
+  },
+  {
+    "en": "Penguin",
+    "vi": "Chim cánh cụt"
+  },
+  {
+    "en": "Perfume",
+    "vi": "Nước hoa"
+  },
+  {
+    "en": "Person",
+    "vi": "Người"
+  },
+  {
+    "en": "Personal care",
+    "vi": "Chăm sóc cá nhân"
+  },
+  {
+    "en": "Piano",
+    "vi": "Đàn piano"
+  },
+  {
+    "en": "Picnic basket",
+    "vi": "Giỏ đi dã ngoại"
+  },
+  {
+    "en": "Picture frame",
+    "vi": "Khung hình"
+  },
+  {
+    "en": "Pig",
+    "vi": "Con lợn"
+  },
+  {
+    "en": "Pillow",
+    "vi": "Cái gối"
+  },
+  {
+    "en": "Pineapple",
+    "vi": "Quả dứa"
+  },
+  {
+    "en": "Pitcher",
+    "vi": "Cái bình"
+  },
+  {
+    "en": "Pizza",
+    "vi": "Pizza"
+  },
+  {
+    "en": "Pizza cutter",
+    "vi": "Máy cắt pizza"
+  },
+  {
+    "en": "Plant",
+    "vi": "Thực vật"
+  },
+  {
+    "en": "Plastic bag",
+    "vi": "Túi nhựa"
+  },
+  {
+    "en": "Plate",
+    "vi": "Đĩa"
+  },
+  {
+    "en": "Platter",
+    "vi": "Đĩa"
+  },
+  {
+    "en": "Plumbing fixture",
+    "vi": "Hệ thống ống nước"
+  },
+  {
+    "en": "Polar bear",
+    "vi": "Gấu bắc cực"
+  },
+  {
+    "en": "Pomegranate",
+    "vi": "Lựu"
+  },
+  {
+    "en": "Popcorn",
+    "vi": "Bỏng ngô"
+  },
+  {
+    "en": "Porch",
+    "vi": "Hiên nhà"
+  },
+  {
+    "en": "Porcupine",
+    "vi": "Nhím"
+  },
+  {
+    "en": "Poster",
+    "vi": "Áp phích"
+  },
+  {
+    "en": "Potato",
+    "vi": "Khoai tây"
+  },
+  {
+    "en": "Power plugs and sockets",
+    "vi": "Phích cắm điện và ổ cắm"
+  },
+  {
+    "en": "Pretzel",
+    "vi": "Pretzel"
+  },
+  {
+    "en": "Printer",
+    "vi": "Máy in"
+  },
+  {
+    "en": "Pumpkin",
+    "vi": "Bí ngô"
+  },
+  {
+    "en": "Punching bag",
+    "vi": "Túi đấm"
+  },
+  {
+    "en": "Rabbit",
+    "vi": "Con thỏ"
+  },
+  {
+    "en": "Raccoon",
+    "vi": "Raccoon"
+  },
+  {
+    "en": "Racket",
+    "vi": "Vợt"
+  },
+  {
+    "en": "Radish",
+    "vi": "Củ cải"
+  },
+  {
+    "en": "Ratchet",
+    "vi": "Ratchet"
+  },
+  {
+    "en": "Raven",
+    "vi": "Raven"
+  },
+  {
+    "en": "Rays and skates",
+    "vi": "Rays và trượt băng"
+  },
+  {
+    "en": "Red panda",
+    "vi": "Panda đỏ"
+  },
+  {
+    "en": "Refrigerator",
+    "vi": "Tủ lạnh"
+  },
+  {
+    "en": "Remote control",
+    "vi": "Điều khiển từ xa"
+  },
+  {
+    "en": "Reptile",
+    "vi": "Bò sát"
+  },
+  {
+    "en": "Rhinoceros",
+    "vi": "Tân tê"
+  },
+  {
+    "en": "Rifle",
+    "vi": "Súng trường"
+  },
+  {
+    "en": "Ring binder",
+    "vi": "Binder vòng"
+  },
+  {
+    "en": "Rocket",
+    "vi": "Tên lửa"
+  },
+  {
+    "en": "Roller skates",
+    "vi": "Giày trượt lăn"
+  },
+  {
+    "en": "Rose",
+    "vi": "Hoa hồng"
+  },
+  {
+    "en": "Rugby ball",
+    "vi": "Bóng bầu dục"
+  },
+  {
+    "en": "Ruler",
+    "vi": "Cái thước kẻ"
+  },
+  {
+    "en": "Salad",
+    "vi": "Xa lát"
+  },
+  {
+    "en": "Salt and pepper shakers",
+    "vi": "SHAKERS muối và hạt tiêu"
+  },
+  {
+    "en": "Sandal",
+    "vi": "Sandal"
+  },
+  {
+    "en": "Sandwich",
+    "vi": "Sandwich"
+  },
+  {
+    "en": "Saucer",
+    "vi": "Cái đĩa"
+  },
+  {
+    "en": "Saxophone",
+    "vi": "Saxophone"
+  },
+  {
+    "en": "Scale",
+    "vi": "Tỉ lệ"
+  },
+  {
+    "en": "Scarf",
+    "vi": "Khăn quàng cổ"
+  },
+  {
+    "en": "Scissors",
+    "vi": "Kéo"
+  },
+  {
+    "en": "Scoreboard",
+    "vi": "Bảng điểm"
+  },
+  {
+    "en": "Scorpion",
+    "vi": "Bọ cạp"
+  },
+  {
+    "en": "Screwdriver",
+    "vi": "Vuốc nít"
+  },
+  {
+    "en": "Sculpture",
+    "vi": "Điêu khắc"
+  },
+  {
+    "en": "Sea lion",
+    "vi": "Sư tử biển"
+  },
+  {
+    "en": "Sea turtle",
+    "vi": "Rùa biển"
+  },
+  {
+    "en": "Seafood",
+    "vi": "Hải sản"
+  },
+  {
+    "en": "Seahorse",
+    "vi": "Cá ngựa"
+  },
+  {
+    "en": "Seat belt",
+    "vi": "Dây an toàn"
+  },
+  {
+    "en": "Segway",
+    "vi": "Segway"
+  },
+  {
+    "en": "Serving tray",
+    "vi": "Phục vụ khay"
+  },
+  {
+    "en": "Sewing machine",
+    "vi": "Máy may"
+  },
+  {
+    "en": "Shark",
+    "vi": "Cá mập"
+  },
+  {
+    "en": "Sheep",
+    "vi": "Con cừu"
+  },
+  {
+    "en": "Shelf",
+    "vi": "Cái kệ"
+  },
+  {
+    "en": "Shellfish",
+    "vi": "Có vỏ"
+  },
+  {
+    "en": "Shirt",
+    "vi": "Áo sơ mi"
+  },
+  {
+    "en": "Shorts",
+    "vi": "Quần short"
+  },
+  {
+    "en": "Shotgun",
+    "vi": "Súng ngắn"
+  },
+  {
+    "en": "Shower",
+    "vi": "Vòi sen"
+  },
+  {
+    "en": "Shrimp",
+    "vi": "Con tôm"
+  },
+  {
+    "en": "Sink",
+    "vi": "Bồn rửa"
+  },
+  {
+    "en": "Skateboard",
+    "vi": "Ván trượt"
+  },
+  {
+    "en": "Ski",
+    "vi": "Trượt tuyết"
+  },
+  {
+    "en": "Skirt",
+    "vi": "Váy ngắn"
+  },
+  {
+    "en": "Skull",
+    "vi": "Sọ"
+  },
+  {
+    "en": "Skunk",
+    "vi": "Con chồn hôi"
+  },
+  {
+    "en": "Skyscraper",
+    "vi": "Tấm chọc trời"
+  },
+  {
+    "en": "Slow cooker",
+    "vi": "Nồi nấu chậm"
+  },
+  {
+    "en": "Snack",
+    "vi": "Đồ ăn vặt"
+  },
+  {
+    "en": "Snail",
+    "vi": "Ốc sên"
+  },
+  {
+    "en": "Snake",
+    "vi": "Rắn"
+  },
+  {
+    "en": "Snowboard",
+    "vi": "Trượt tuyết"
+  },
+  {
+    "en": "Snowman",
+    "vi": "Người tuyết"
+  },
+  {
+    "en": "Snowmobile",
+    "vi": "Xe trượt tuyết"
+  },
+  {
+    "en": "Snowplow",
+    "vi": "Snowplow"
+  },
+  {
+    "en": "Soap dispenser",
+    "vi": "Người phân phối xà phòng"
+  },
+  {
+    "en": "Sock",
+    "vi": "Tất"
+  },
+  {
+    "en": "Sofa bed",
+    "vi": "Giường sofa"
+  },
+  {
+    "en": "Sombrero",
+    "vi": "Sombrero"
+  },
+  {
+    "en": "Sparrow",
+    "vi": "Sparrow"
+  },
+  {
+    "en": "Spatula",
+    "vi": "Thìa"
+  },
+  {
+    "en": "Spice rack",
+    "vi": "Giá gia vị"
+  },
+  {
+    "en": "Spider",
+    "vi": "Nhện"
+  },
+  {
+    "en": "Spoon",
+    "vi": "Thìa"
+  },
+  {
+    "en": "Sports equipment",
+    "vi": "Thiết bị thể thao"
+  },
+  {
+    "en": "Sports uniform",
+    "vi": "Đồng phục thể thao"
+  },
+  {
+    "en": "Squash",
+    "vi": "Bạo"
+  },
+  {
+    "en": "Squid",
+    "vi": "Mực"
+  },
+  {
+    "en": "Squirrel",
+    "vi": "Con sóc"
+  },
+  {
+    "en": "Stairs",
+    "vi": "Cầu thang"
+  },
+  {
+    "en": "Stapler",
+    "vi": "Stapler"
+  },
+  {
+    "en": "Starfish",
+    "vi": "Sao biển"
+  },
+  {
+    "en": "Stationary bicycle",
+    "vi": "Xe đạp đứng yên"
+  },
+  {
+    "en": "Stethoscope",
+    "vi": "Bệnh ống nghe"
+  },
+  {
+    "en": "Stool",
+    "vi": "Phân"
+  },
+  {
+    "en": "Stop sign",
+    "vi": "Dấu hiệu dừng"
+  },
+  {
+    "en": "Strawberry",
+    "vi": "Quả dâu"
+  },
+  {
+    "en": "Street light",
+    "vi": "Đèn đường"
+  },
+  {
+    "en": "Stretcher",
+    "vi": "Cáng"
+  },
+  {
+    "en": "Studio couch",
+    "vi": "Studio Couch"
+  },
+  {
+    "en": "Submarine",
+    "vi": "Tàu ngầm"
+  },
+  {
+    "en": "Submarine sandwich",
+    "vi": "Sandwich tàu ngầm"
+  },
+  {
+    "en": "Suit",
+    "vi": "Bộ đồ"
+  },
+  {
+    "en": "Suitcase",
+    "vi": "Va li"
+  },
+  {
+    "en": "Sun hat",
+    "vi": "Mũ mặt trời"
+  },
+  {
+    "en": "Sunflower",
+    "vi": "Hướng dương"
+  },
+  {
+    "en": "Sunglasses",
+    "vi": "Kính râm"
+  },
+  {
+    "en": "Surfboard",
+    "vi": "Ván lướt sóng"
+  },
+  {
+    "en": "Sushi",
+    "vi": "Sushi"
+  },
+  {
+    "en": "Swan",
+    "vi": "Thiên nga"
+  },
+  {
+    "en": "Swim cap",
+    "vi": "Mũ bơi"
+  },
+  {
+    "en": "Swimming pool",
+    "vi": "Hồ bơi"
+  },
+  {
+    "en": "Swimwear",
+    "vi": "Đồ bơi"
+  },
+  {
+    "en": "Sword",
+    "vi": "Gươm"
+  },
+  {
+    "en": "Syringe",
+    "vi": "Ống tiêm"
+  },
+  {
+    "en": "Table",
+    "vi": "Bàn"
+  },
+  {
+    "en": "Table tennis racket",
+    "vi": "Bảng bóng bàn"
+  },
+  {
+    "en": "Tablet computer",
+    "vi": "Máy tính bảng"
+  },
+  {
+    "en": "Tableware",
+    "vi": "Bộ đồ ăn"
+  },
+  {
+    "en": "Taco",
+    "vi": "Taco"
+  },
+  {
+    "en": "Tank",
+    "vi": "Xe tăng"
+  },
+  {
+    "en": "Tap",
+    "vi": "Vỗ nhẹ"
+  },
+  {
+    "en": "Tart",
+    "vi": "Chua cay"
+  },
+  {
+    "en": "Taxi",
+    "vi": "Taxi"
+  },
+  {
+    "en": "Tea",
+    "vi": "Trà"
+  },
+  {
+    "en": "Teapot",
+    "vi": "Ấm trà"
+  },
+  {
+    "en": "Teddy bear",
+    "vi": "Gấu bông"
+  },
+  {
+    "en": "Telephone",
+    "vi": "Điện thoại"
+  },
+  {
+    "en": "Television",
+    "vi": "Tivi"
+  },
+  {
+    "en": "Tennis ball",
+    "vi": "Bóng tennis"
+  },
+  {
+    "en": "Tennis racket",
+    "vi": "Vợt tennis"
+  },
+  {
+    "en": "Tent",
+    "vi": "Lều"
+  },
+  {
+    "en": "Tiara",
+    "vi": "Tiara"
+  },
+  {
+    "en": "Tick",
+    "vi": "Đánh dấu"
+  },
+  {
+    "en": "Tie",
+    "vi": "Cà vạt"
+  },
+  {
+    "en": "Tiger",
+    "vi": "Con hổ"
+  },
+  {
+    "en": "Tin can",
+    "vi": "Thiếc có thể"
+  },
+  {
+    "en": "Tire",
+    "vi": "Lốp xe"
+  },
+  {
+    "en": "Toaster",
+    "vi": "Máy nướng bánh mì"
+  },
+  {
+    "en": "Toilet",
+    "vi": "Nhà vệ sinh"
+  },
+  {
+    "en": "Toilet paper",
+    "vi": "Giấy vệ sinh"
+  },
+  {
+    "en": "Tomato",
+    "vi": "Cà chua"
+  },
+  {
+    "en": "Tool",
+    "vi": "Dụng cụ"
+  },
+  {
+    "en": "Toothbrush",
+    "vi": "Bàn chải đánh răng"
+  },
+  {
+    "en": "Tortoise",
+    "vi": "Rùa"
+  },
+  {
+    "en": "Towel",
+    "vi": "Cái khăn lau"
+  },
+  {
+    "en": "Tower",
+    "vi": "Tháp"
+  },
+  {
+    "en": "Toy",
+    "vi": "Đồ chơi"
+  },
+  {
+    "en": "Traffic light",
+    "vi": "Đèn giao thông"
+  },
+  {
+    "en": "Traffic sign",
+    "vi": "Dấu hiệu giao thông"
+  },
+  {
+    "en": "Train",
+    "vi": "Xe lửa"
+  },
+  {
+    "en": "Training bench",
+    "vi": "Băng ghế đào tạo"
+  },
+  {
+    "en": "Treadmill",
+    "vi": "Máy chạy bộ"
+  },
+  {
+    "en": "Tree",
+    "vi": "Cây"
+  },
+  {
+    "en": "Tree house",
+    "vi": "Ngôi nhà trên cây"
+  },
+  {
+    "en": "Tripod",
+    "vi": "Chân máy"
+  },
+  {
+    "en": "Trombone",
+    "vi": "Trombone"
+  },
+  {
+    "en": "Trousers",
+    "vi": "Quần dài"
+  },
+  {
+    "en": "Truck",
+    "vi": "Xe tải"
+  },
+  {
+    "en": "Trumpet",
+    "vi": "Trumpet"
+  },
+  {
+    "en": "Turkey",
+    "vi": "Thổ Nhĩ Kỳ"
+  },
+  {
+    "en": "Turtle",
+    "vi": "Con rùa"
+  },
+  {
+    "en": "Umbrella",
+    "vi": "Chiếc ô"
+  },
+  {
+    "en": "Unicycle",
+    "vi": "Xe đạp"
+  },
+  {
+    "en": "Van",
+    "vi": "Van"
+  },
+  {
+    "en": "Vase",
+    "vi": "Lọ cắm hoa"
+  },
+  {
+    "en": "Vegetable",
+    "vi": "Rau quả"
+  },
+  {
+    "en": "Vehicle",
+    "vi": "Phương tiện giao thông"
+  },
+  {
+    "en": "Vehicle registration plate",
+    "vi": "Tấm đăng ký xe"
+  },
+  {
+    "en": "Violin",
+    "vi": "Violin"
+  },
+  {
+    "en": "Volleyball",
+    "vi": "Bóng chuyền"
+  },
+  {
+    "en": "Waffle",
+    "vi": "Bánh quế"
+  },
+  {
+    "en": "Waffle iron",
+    "vi": "Bánh quế"
+  },
+  {
+    "en": "Wall clock",
+    "vi": "Đồng hồ treo tường"
+  },
+  {
+    "en": "Wardrobe",
+    "vi": "Tủ quần áo"
+  },
+  {
+    "en": "Washing machine",
+    "vi": "Máy giặt"
+  },
+  {
+    "en": "Waste container",
+    "vi": "Thùng chứa chất thải"
+  },
+  {
+    "en": "Watch",
+    "vi": "Đồng hồ"
+  },
+  {
+    "en": "Watercraft",
+    "vi": "Thủy phi cơ"
+  },
+  {
+    "en": "Watermelon",
+    "vi": "Dưa hấu"
+  },
+  {
+    "en": "Weapon",
+    "vi": "Vũ khí"
+  },
+  {
+    "en": "Whale",
+    "vi": "Cá voi"
+  },
+  {
+    "en": "Wheel",
+    "vi": "Bánh xe"
+  },
+  {
+    "en": "Wheelchair",
+    "vi": "Xe lăn"
+  },
+  {
+    "en": "Whisk",
+    "vi": "Whisk"
+  },
+  {
+    "en": "Whiteboard",
+    "vi": "Bảng trắng"
+  },
+  {
+    "en": "Willow",
+    "vi": "Cây liễu"
+  },
+  {
+    "en": "Window",
+    "vi": "Cửa sổ"
+  },
+  {
+    "en": "Window blind",
+    "vi": "Cửa sổ mù"
+  },
+  {
+    "en": "Wine",
+    "vi": "Rượu"
+  },
+  {
+    "en": "Wine glass",
+    "vi": "Ly rượu"
+  },
+  {
+    "en": "Wine rack",
+    "vi": "Giá rượu"
+  },
+  {
+    "en": "Winter melon",
+    "vi": "Mưa mùa đông"
+  },
+  {
+    "en": "Wok",
+    "vi": "Chảo"
+  },
+  {
+    "en": "Woman",
+    "vi": "Đàn bà"
+  },
+  {
+    "en": "Wood-burning stove",
+    "vi": "Bếp đốt gỗ"
+  },
+  {
+    "en": "Woodpecker",
+    "vi": "Chim gõ kiến"
+  },
+  {
+    "en": "Worm",
+    "vi": "Sâu"
+  },
+  {
+    "en": "Wrench",
+    "vi": "Cờ lê"
+  },
+  {
+    "en": "Zebra",
+    "vi": "Ngựa vằn"
+  },
+  {
+    "en": "Zucchini",
+    "vi": "Zucchini"
+  }
+]

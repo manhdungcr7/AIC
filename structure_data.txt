@@ -1,0 +1,91 @@
+Trong ổ đĩa D, trong thư mục data
+
+các video được lưu dưới dạng L**_V***.mp4 ví dụ L21_V001.mp4 là video thứ 1 của tập videos L21, các video của 1 tập được lưu trong folder video là folder con của folder của tập videos đó, ví dụ "D:\data\Videos_L21\video\L21_V001.mp4"
+
+các keyframe được lưu dưới dạng ***.jpg ví dụ 001.jpg và được lưu trong folder với tên là video chứa keyframe đó ví dụ L21_001, folder này là folder con của folder keyframes với folder cha là folder với tên là tập videos chứa các video đó ví dụ Keyframes_L21, ví dụ "D:\data\Keyframes_L21\keyframes\L21_V001\001.jpg" là keyframe đầu tiên của video L21_V001.mp4 của tập videos L21
+
+các file map keyframe được lưu dưới dạng L**_V***.csv ví dụ L21_V001.csv là file map keyframe của video L21_V001.mp4, các file .csv này được lưu trong folder map-keyframes là folder con của map-keyframes-aic25-b1, ví dụ "D:\data\map-keyframes-aic25-b1\map-keyframes\L21_V001.csv", dưới đây là 1 phần của file L21_V001.csv
+n,pts_time,fps,frame_idx
+1,0.0,30.0,0
+2,3.0,30.0,90
+3,8.7,30.0,261
+4,11.7333,30.0,351
+5,13.7,30.0,411
+6,17.7,30.0,531
+7,23.7,30.0,711
+8,28.6,30.0,858
+9,30.7,30.0,921
+10,37.7,30.0,1131
+11,42.7,30.0,1281
+12,45.7,30.0,1371
+13,51.7,30.0,1551
+14,58.7,30.0,1761
+15,62.9,30.0,1887
+
+
+(frame_idx phải +1 thì mới ra số thứ tự frame thực tế trong video nếu video bắt đầu từ frame 1), (còn n là số thứ tự key frame)
+
+
+các file metadata được lưu dưới dạng L**_V***.json, ví dụ L21_V001.json là file metadata của video L21_V001 thuộc tập videos L21, các file .json này được lưu trong folder media-info thuộc folder media-info-aic25-b1, ví dụ "D:\data\media-info-aic25-b1\media-info\L21_V001.json", dưới đây là nội dung của file L21_V001.json
+{
+    "author": "60 Giây Official",
+    "channel_id": "UCRjzfa1E0gA50lvDQipbDMg",
+    "channel_url": "https://www.youtube.com/channel/UCRjzfa1E0gA50lvDQipbDMg",
+    "description": "60 Giây Sáng - Ngày 01/08/2024 - HTV Tin Tức Mới Nhất 2024\n► Đăng ký KÊNH để xem Tin Tức Mới Nhất: https://bit.ly/2HoUna4\nKênh Tin Tức Thời Sự 60 Giây Là Kênh Tổng Hợp Tin Tức - Sự Kiện - Giải trí Nhanh Nhất Việt Nam.\n\n©️ Bản quyền Tin Tức thuộc HTV - Đài Truyền hình TP.HCM\n©️ The copyright of this video belongs to HTV - Ho Chi Minh City Television\n#TintucthoisuVietnam\n#HTVTintuc #HTVnews #HTV60s #60Giay #60s\n------------\nXem TV online tại Truyền hình HTVC:\n✅ Web / Wap mobile :\n► https://hplus.com.vn\n► https://htvc.com.vn/\n► https://htvc.tv/\n✅ App mobile/TV HTVC :\n► IOS: https://goo.gl/Dih3DB\n► Android: https://goo.gl/XGBzxg\n► Smart TV /STB : Tải HTVC for Android TV\n.\n✅ Theo dõi HTVC trên Mạng xã hội :\n- Facebook Show : https://www.facebook.com/HPlusOfficial\n- Instagram Show : https://www.instagram.com/htvc_truyen_hinh_internet/\n- Lotus Show : https://lotus.vn/w/profile/18444255300272761.htm\n- Tiktok News : https://www.tiktok.com/@htvc.tintuc\n- Tiktok Phim : https://www.tiktok.com/@htvc.phimtruyen\n- Tiktok Show : https://www.tiktok.com/@htvc.truyenhinh\n- Youtube Phim : https://www.youtube.com/c/HplusVn\n- Youtube Phim : https://www.youtube.com/c/HTVCPhim\n- Youtube News : https://www.youtube.com/c/HTV60s",
+    "keywords": [
+        "HTV Tin tức",
+        "HTV News",
+        "chuong trinh 60 giay",
+        "chuong trinh 60s",
+        "ban tin 60 giay",
+        "ban tin 60s",
+        "60 giay",
+        "60s",
+        "60 giay hom nay",
+        "Tin tức 60 giây",
+        "TIN TUC 60 GIAY",
+        "TIN TỨC 60 GI Y",
+        "tin tuc 60 giay",
+        "tin tức",
+        "60 giây",
+        "Tin Tức",
+        "TIN TUC",
+        "60 GIAY",
+        "Tin Tức Mới",
+        "Tin Tức Mới Nhất",
+        "60 Giây",
+        "HTV Tin Tức",
+        "HTV news",
+        "Xem tin tức mới nhất",
+        "Xem tin tức",
+        "Hôm nay xem gì",
+        "60 giây Sáng",
+        "60 giây chiều",
+        "Bản tin 60s",
+        "Tin tức thời sự việt nam",
+        "Tin tuc thoi su Viet nam"
+    ],
+    "length": 1262,
+    "publish_date": "01/08/2024",
+    "thumbnail_url": "https://i.ytimg.com/vi/Rzpw5WR7nAY/sddefault.jpg?v=66ab0d4e",
+    "title": "60 Giây Sáng - Ngày 01082024 - HTV Tin Tức Mới Nhất 2024",
+    "watch_url": "https://youtube.com/watch?v=Rzpw5WR7nAY"
+}
+*Một vài video trong dữ liệu được cung cấp có thể không có file metadata.* 
+
+các file objects được lưu dưới dạng ***.json, ví dụ 001.json, 1 file .json này là tương ứng với dictionary object được trích xuất ra từ 1 keyframe, và những file này được lưu trong folder với tên là video chứa keyframe đó ví dụ L21_V001, tất cả folder này được lưu trong folder objects là folder con của objects-aic25-b1, ví dụ "D:\data\objects-aic25-b1\objects\L21_V001\001.json", Chi tiết kết quả từ mô hình phát hiện vật thể có thể xem ví dụ tại đây https://www.tensorflow.org/hub/tutorials/object_detection.
+Looking at the JSON file 001.json, I can see it contains the following keys:
+
+detection_scores - An array of confidence scores for detected objects (as strings)
+detection_class_names - An array of class identifiers in the format "/m/xxxxx"
+detection_class_entities - An array of human-readable entity names (like "Lantern", "Skyscraper", "Tower", etc.)
+detection_boxes - An array of bounding box coordinates for each detection (as arrays of 4 string values)
+detection_class_labels - An array of numeric class labels (as strings)
+Tổng cộng có 5 keys trong dictionary này, tất cả đều liên quan đến kết quả object detection với thông tin về điểm số, tên class, bounding boxes và labels của các đối tượng được phát hiện.
+
+dưới đây là tất cả các class name của object cho tất cả keyframe này
+['Accordion', 'Adhesive tape', 'Aircraft', 'Airplane', 'Alarm clock', 'Alpaca', 'Ambulance', 'Animal', 'Ant', 'Antelope', 'Apple', 'Armadillo', 'Artichoke', 'Asparagus', 'Auto part', 'Axe', 'Backpack', 'Bagel', 'Baked goods', 'Balance beam', 'Ball', 'Balloon', 'Banana', 'Band-aid', 'Banjo', 'Barge', 'Barrel', 'Baseball bat', 'Baseball glove', 'Bat', 'Bathroom accessory', 'Bathroom cabinet', 'Bathtub', 'Beaker', 'Bear', 'Bed', 'Bee', 'Beehive', 'Beer', 'Beetle', 'Bell pepper', 'Belt', 'Bench', 'Bicycle', 'Bicycle helmet', 'Bicycle wheel', 'Bidet', 'Billboard', 'Billiard table', 'Binoculars', 'Bird', 'Blender', 'Blue jay', 'Boat', 'Book', 'Bookcase', 'Boot', 'Bottle', 'Bow and arrow', 'Bowl', 'Bowling equipment', 'Box', 'Boy', 'Brassiere', 'Bread', 'Briefcase', 'Broccoli', 'Bronze sculpture', 'Brown bear', 'Building', 'Bull', 'Burrito', 'Bus', 'Bust', 'Butterfly', 'Cabbage', 'Cabinetry', 'Cake', 'Cake stand', 'Calculator', 'Camel', 'Camera', 'Can opener', 'Canary', 'Candle', 'Candy', 'Cannon', 'Canoe', 'Cantaloupe', 'Car', 'Carnivore', 'Carrot', 'Cart', 'Cassette deck', 'Castle', 'Cat', 'Cat furniture', 'Caterpillar', 'Cattle', 'Ceiling fan', 'Cello', 'Centipede', 'Chainsaw', 'Chair', 'Cheese', 'Cheetah', 'Chest of drawers', 'Chicken', 'Chisel', 'Chopsticks', 'Christmas tree', 'Clock', 'Closet', 'Clothing', 'Coat', 'Cocktail', 'Cocktail shaker', 'Coconut', 'Coffee', 'Coffee cup', 'Coffee table', 'Coffeemaker', 'Coin', 'Common fig', 'Computer keyboard', 'Computer monitor', 'Computer mouse', 'Convenience store', 'Cookie', 'Corded phone', 'Cosmetics', 'Couch', 'Countertop', 'Cowboy hat', 'Crab', 'Cream', 'Cricket ball', 'Crocodile', 'Croissant', 'Crown', 'Cucumber', 'Cupboard', 'Curtain', 'Cutting board', 'Dagger', 'Dairy', 'Deer', 'Desk', 'Dessert', 'Diaper', 'Dice', 'Digital clock', 'Dinosaur', 'Dishwasher', 'Dog', 'Dog bed', 'Doll', 'Dolphin', 'Door', 'Door handle', 'Doughnut', 'Dragonfly', 'Drawer', 'Dress', 'Drill', 'Drink', 'Drinking straw', 'Drum', 'Duck', 'Dumbbell', 'Eagle', 'Earrings', 'Egg', 'Elephant', 'Envelope', 'Eraser', 'Face powder', 'Falcon', 'Fashion accessory', 'Fast food', 'Fax', 'Fedora', 'Filing cabinet', 'Fire hydrant', 'Fireplace', 'Fish', 'Flag', 'Flashlight', 'Flower', 'Flowerpot', 'Flute', 'Flying disc', 'Food', 'Food processor', 'Football', 'Football helmet', 'Footwear', 'Fork', 'Fountain', 'Fox', 'French fries', 'Frog', 'Fruit', 'Frying pan', 'Furniture', 'Gas stove', 'Giraffe', 'Girl', 'Glasses', 'Glove', 'Goat', 'Goggles', 'Goldfish', 'Golf ball', 'Golf cart', 'Gondola', 'Goose', 'Grape', 'Grapefruit', 'Guacamole', 'Guitar', 'Hair dryer', 'Hamburger', 'Hammer', 'Hamster', 'Hand dryer', 'Handbag', 'Handgun', 'Harbor seal', 'Harp', 'Harpsichord', 'Hat', 'Headphones', 'Heater', 'Hedgehog', 'Helicopter', 'Helmet', 'High heels', 'Hiking equipment', 'Hippopotamus', 'Home appliance', 'Honeycomb', 'Horizontal bar', 'Horn', 'Horse', 'Hot dog', 'House', 'Houseplant', 'Human arm', 'Human beard', 'Human body', 'Human ear', 'Human eye', 'Human face', 'Human foot', 'Human hair', 'Human hand', 'Human head', 'Human leg', 'Human mouth', 'Human nose', 'Humidifier', 'Ice cream', 'Infant bed', 'Insect', 'Invertebrate', 'Ipod', 'Isopod', 'Jacket', 'Jacuzzi', 'Jaguar', 'Jeans', 'Jellyfish', 'Jet ski', 'Jug', 'Juice', 'Kangaroo', 'Kettle', 'Kitchen & dining room table', 'Kitchen appliance', 'Kitchen knife', 'Kitchen utensil', 'Kite', 'Knife', 'Koala', 'Ladder', 'Ladle', 'Ladybug', 'Lamp', 'Land vehicle', 'Lantern', 'Laptop', 'Lavender', 'Lemon', 'Leopard', 'Lifejacket', 'Light bulb', 'Light switch', 'Lighthouse', 'Lily', 'Limousine', 'Lion', 'Lipstick', 'Lizard', 'Lobster', 'Loveseat', 'Luggage and bags', 'Lynx', 'Magpie', 'Mammal', 'Man', 'Mango', 'Maple', 'Marine invertebrates', 'Marine mammal', 'Measuring cup', 'Mechanical fan', 'Medical equipment', 'Microphone', 'Microwave oven', 'Milk', 'Miniskirt', 'Mirror', 'Missile', 'Mixer', 'Mixing bowl', 'Mobile phone', 'Monkey', 'Moths and butterflies', 'Motorcycle', 'Mouse', 'Muffin', 'Mug', 'Mule', 'Mushroom', 'Musical instrument', 'Musical keyboard', 'Nail', 'Necklace', 'Nightstand', 'Oboe', 'Office building', 'Office supplies', 'Orange', 'Organ', 'Ostrich', 'Otter', 'Oven', 'Owl', 'Oyster', 'Paddle', 'Palm tree', 'Pancake', 'Panda', 'Paper towel', 'Parachute', 'Parking meter', 'Parrot', 'Pasta', 'Pastry', 'Peach', 'Pear', 'Pen', 'Pencil case', 'Penguin', 'Perfume', 'Person', 'Personal care', 'Piano', 'Picnic basket', 'Picture frame', 'Pig', 'Pillow', 'Pineapple', 'Pitcher', 'Pizza', 'Pizza cutter', 'Plant', 'Plastic bag', 'Plate', 'Platter', 'Plumbing fixture', 'Polar bear', 'Pomegranate', 'Popcorn', 'Porch', 'Porcupine', 'Poster', 'Potato', 'Power plugs and sockets', 'Pretzel', 'Printer', 'Pumpkin', 'Punching bag', 'Rabbit', 'Raccoon', 'Racket', 'Radish', 'Ratchet', 'Raven', 'Rays and skates', 'Red panda', 'Refrigerator', 'Remote control', 'Reptile', 'Rhinoceros', 'Rifle', 'Ring binder', 'Rocket', 'Roller skates', 'Rose', 'Rugby ball', 'Ruler', 'Salad', 'Salt and pepper shakers', 'Sandal', 'Sandwich', 'Saucer', 'Saxophone', 'Scale', 'Scarf', 'Scissors', 'Scoreboard', 'Scorpion', 'Screwdriver', 'Sculpture', 'Sea lion', 'Sea turtle', 'Seafood', 'Seahorse', 'Seat belt', 'Segway', 'Serving tray', 'Sewing machine', 'Shark', 'Sheep', 'Shelf', 'Shellfish', 'Shirt', 'Shorts', 'Shotgun', 'Shower', 'Shrimp', 'Sink', 'Skateboard', 'Ski', 'Skirt', 'Skull', 'Skunk', 'Skyscraper', 'Slow cooker', 'Snack', 'Snail', 'Snake', 'Snowboard', 'Snowman', 'Snowmobile', 'Snowplow', 'Soap dispenser', 'Sock', 'Sofa bed', 'Sombrero', 'Sparrow', 'Spatula', 'Spice rack', 'Spider', 'Spoon', 'Sports equipment', 'Sports uniform', 'Squash', 'Squid', 'Squirrel', 'Stairs', 'Stapler', 'Starfish', 'Stationary bicycle', 'Stethoscope', 'Stool', 'Stop sign', 'Strawberry', 'Street light', 'Stretcher', 'Studio couch', 'Submarine', 'Submarine sandwich', 'Suit', 'Suitcase', 'Sun hat', 'Sunflower', 'Sunglasses', 'Surfboard', 'Sushi', 'Swan', 'Swim cap', 'Swimming pool', 'Swimwear', 'Sword', 'Syringe', 'Table', 'Table tennis racket', 'Tablet computer', 'Tableware', 'Taco', 'Tank', 'Tap', 'Tart', 'Taxi', 'Tea', 'Teapot', 'Teddy bear', 'Telephone', 'Television', 'Tennis ball', 'Tennis racket', 'Tent', 'Tiara', 'Tick', 'Tie', 'Tiger', 'Tin can', 'Tire', 'Toaster', 'Toilet', 'Toilet paper', 'Tomato', 'Tool', 'Toothbrush', 'Tortoise', 'Towel', 'Tower', 'Toy', 'Traffic light', 'Traffic sign', 'Train', 'Training bench', 'Treadmill', 'Tree', 'Tree house', 'Tripod', 'Trombone', 'Trousers', 'Truck', 'Trumpet', 'Turkey', 'Turtle', 'Umbrella', 'Unicycle', 'Van', 'Vase', 'Vegetable', 'Vehicle', 'Vehicle registration plate', 'Violin', 'Volleyball', 'Waffle', 'Waffle iron', 'Wall clock', 'Wardrobe', 'Washing machine', 'Waste container', 'Watch', 'Watercraft', 'Watermelon', 'Weapon', 'Whale', 'Wheel', 'Wheelchair', 'Whisk', 'Whiteboard', 'Willow', 'Window', 'Window blind', 'Wine', 'Wine glass', 'Wine rack', 'Winter melon', 'Wok', 'Woman', 'Wood-burning stove', 'Woodpecker', 'Worm', 'Wrench', 'Zebra', 'Zucchini']
+
+CLIP features: Chứa thông tin CLIP features (từ model clip-ViT-B-32) của tất cả các frames trong thư mục Keyframes. Tất cả các CLIP features của các keyframe sẽ được lưu thành một file npy duy nhất, với thứ tự của các vector features tăng dần ứng với chỉ số của keyframes.
+trong mỗi file .npy này tương ứng với mỗi video lưu dòng thứ nhất là tương ứng với keyframe thứ nhất, dòng thứ 2 là tương ứng với keyframe thứ 2, ... 
+các file này được dưới dạng L**_***.npy ví dụ L21_V001.npy, tất cả các file .npy này được lưu trong folder clip-features-32 thuộc folder clip-features-32-aic25-b1, ví dụ "D:\data\clip-features-32-aic25-b1\clip-features-32\L21_V001.npy"

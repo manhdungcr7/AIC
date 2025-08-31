@@ -1,0 +1,111 @@
+Giới thiệu chung
+Chúng ta có một hệ thống lưu trữ khung hình video với Qdrant (vector DB) và PostgreSQL (thông tin metadata như đường dẫn, thời gian của khung hình) và thư mục data chứa các khung hình/video. Nhiệm vụ là thiết kế pipeline truy vấn, phân biệt hai chế độ: tìm 1 khoảnh khắc (một câu mô tả) và tìm chuỗi nhiều khoảnh khắc (n câu mô tả tuần tự). Output mong muốn gồm thông tin khung hình: video_id, frame_idx, frame_path, pts_time.
+Pipeline đề xuất gồm các bước sau: 
+- Embed câu truy vấn (text): Preprocessing và Chuyển mỗi câu mô tả sang vector (dùng mô hình đa ngôn ngữ/CLIP) để tìm kiếm trong Qdrant. 
+- Tìm khung hình phù hợp: Sử dụng Qdrant để tìm các khung hình có embedding gần nhất với vector truy vấn. Với truy vấn đơn, tìm trực tiếp top-k khung hình. Với truy vấn chuỗi, thực hiện lặp: tìm khung hình đầu tiên rồi lần lượt tìm khung kế tiếp với điều kiện cùng video và xuất hiện sau khung trước.
+- Object re- ranking
+- Lọc và ghép chuỗi (với truy vấn chuỗi): Kết hợp các khung hình tìm được thành chuỗi tuần tự, tính điểm chuỗi (ví dụ tổng score các khung hoặc trung bình) để xếp hạng. Giữ top-k chuỗi tốt nhất.
+- Trả về thông tin chi tiết: Dùng PostgreSQL (hoặc payload trong Qdrant) để truy vấn thêm frame_path và pts_time từ video_id, frame_idx.
+- Đầu ra: Với truy vấn đơn, trả về danh sách top-k khung với {video_id, frame_idx, frame_path, pts_time}; với chuỗi, trả về top-k chuỗi, mỗi chuỗi gồm dãy khung có cùng định dạng.
+Toàn bộ pipeline sẽ được triển khai qua một script Python (chạy local) gồm các module rõ ràng.
+Xử lý truy vấn một khoảnh khắc
+1.	Nhận đầu vào: Số lượng khoảnh khắc = 1 và câu mô tả (tiếng Việt hoặc tiếng Anh).
+2.	Chuẩn hóa câu truy vấn: preprocessing đảm bảo tính nhất quán với embedding model.
+3.	Tạo vector: Dùng một mô hình embedding model clip-ViT-B-32 để chuyển câu thành vector số.
+4.	Tìm kiếm Qdrant: Gửi vector này vào Qdrant, nhận về top-k điểm ảnh (những điểm ảnh được đánh index đại diện cho các khung hình) gần nhất. 
+5.	Object re-ranking
+6.	Lấy thông tin khung hình: Với mỗi kết quả từ Qdrant có (frame_id, video_id, frame_idx, score), truy vấn PostgreSQL (hoặc sử dụng payload Qdrant nếu đã lưu) để lấy frame_path và pts_time.
+7.	Trả kết quả: Xuất ra danh sách top-k khung hình, mỗi mục gồm: video_id, frame_idx, frame_path, pts_time, cùng với điểm tương đồng (optional).
+Ví dụ sơ đồ xử lý một truy vấn đơn:
+User -> text mô tả -> Chuẩn hóa -> Embedding -> Qdrant.search(vector) -> Object re-ranking -> danh sách (video_id, frame_idx, score) -> Lấy frame_path & time -> Kết quả
+Xử lý truy vấn chuỗi nhiều khoảnh khắc
+Khi có n câu mô tả tuần tự, pipeline thực hiện lần lượt:
+1.	Nhập đầu vào: Số lượng khoảnh khắc n và danh sách n câu mô tả desc[1], desc[2], ..., desc[n].
+2.	Chuẩn hóa & Embedding: Tương tự bước trên, tạo vector[i] cho từng câu desc[i].
+3.	Tìm khung đầu tiên: Tìm top-k khung cho desc[1] như trên, lưu danh sách candidates = [(video_id, idx, score), ...].
+4.	Object re-ranking
+5.	Duyệt tiếp cho khung kế tiếp: Với mỗi khung trong candidates, thực hiện tìm kiếm cho desc[2] nhưng phải thoả mãn cùng video_id và frame_idx > idx (đảm bảo thứ tự thời gian). Cụ thể:
+6.	Phương án 1 (tìm theo từng khung): Dùng Qdrant search cho vector[2] kèm filter video_id = cur_video và frame_idx >= cur_idx+1, lấy top-k2 kết quả. Gộp mỗi kết quả với khung trước thành chuỗi dài 2.
+7.	Phương án 2 (beam search): Tìm top-k chung cho vector[2] không filter, rồi từ đó lọc các khung thỏa video_id và idx > idx1, nhưng có thể bỏ lỡ một số chuỗi tốt.
+8.	(Khi n lớn, nên giới hạn beam size để không nổ combinatoric explosion.)
+9.	Tiếp tục cho đến khung thứ n: Lặp lại như bước 4 cho từng câu mô tả tiếp theo, duy trì tập candidate_chains gồm các chuỗi đã tìm được với điểm cộng dồn (ví dụ tổng các score từng khung). Mỗi lần mở rộng, giữ lại top-K chuỗi có tổng score cao nhất (beam width).
+10.	Điểm chuỗi và xếp hạng: Tính điểm cho mỗi chuỗi (có thể là tổng hoặc trung bình score các khung trong chuỗi). Sắp xếp các chuỗi theo điểm và giữ top-K chuỗi hàng đầu.
+11.	Lấy thông tin bổ sung: Tương tự, với mỗi khung trong chuỗi, truy vấn Postgres để lấy frame_path và pts_time.
+12.	Trả kết quả: Xuất top-K chuỗi, mỗi chuỗi là dãy khung {video_id, frame_idx, frame_path, pts_time}.
+Tóm tắt sơ đồ xử lý chuỗi:
+User -> [desc1..descn] -> Chuẩn hóa -> [vec1..vecn] 
+-> Qdrant.search(vec1) -> cand1 -> Object re-ranking
+-> for mỗi cand in cand1: Qdrant.search(vec2 | filter same video, idx>prev) -> cand2 chains 
+-> ... lặp cho vec3..vecn ...
+-> Kết quả là top-K chuỗi (với thông tin video_id, frame_idx, path, time)
+Chú ý: Đảm bảo tính liên tục thời gian và cùng video. Có thể điều chỉnh cách tính điểm chuỗi nếu muốn khích lệ thời gian gần nhau hơn hoặc khấu trừ gap lớn.
+Đầu ra mong muốn
+•	Với truy vấn đơn: danh sách top-k khung, mỗi khung bao gồm video_id, frame_idx, frame_path, pts_time (thời gian phát).
+•	Với truy vấn chuỗi: top-k chuỗi, mỗi chuỗi chứa dãy khung (có thể trả theo định dạng nested list) với thông tin tương tự. Ví dụ, chuỗi có 3 khoảnh khắc sẽ trả danh sách 3 mục, mỗi mục có video_id, frame_idx, frame_path, pts_time.
+Kết quả này dễ dàng hiển thị sau hoặc chuyển giao cho giao diện.
+Kiến trúc và các file mã nguồn
+Để triển khai hệ thống trên, ta chia mã nguồn thành các file/module cụ thể. Ưu tiên giữ mọi thứ đơn giản, tận dụng thư viện sẵn có của Qdrant và cơ sở dữ liệu:
+•	config.py: Chứa cấu hình kết nối (URL, port) cho Qdrant và PostgreSQL. Ví dụ:
+
+ 	QDRANT_URL = "http://localhost:6333"
+QDRANT_API_KEY = "..."  # nếu cần
+POSTGRES_URI = "postgresql://user:pass@localhost/dbname"
+ 	Có thể đặt các thông số như tên collection Qdrant, tên bảng Postgres, kích thước top_k mặc định…
+•	qdrant_utils.py: Định nghĩa các hàm kết nối và truy vấn Qdrant. Ví dụ:
+•	Hàm connect_qdrant() để tạo client Qdrant (dùng thư viện qdrant-client).
+•	Hàm search_frames(vector, top_k, filter=None) thực hiện truy vấn vector search; nếu filter được cung cấp, dùng API filter theo video_id và frame_idx. Trả về danh sách điểm (có chứa id, score, và payload như video_id, frame_idx).
+•	(Tùy chọn) Hàm embed_text(text) nếu tích hợp model embedding (hoặc đặt trong file khác).
+•	postgres_utils.py: Chứa hàm lấy thông tin metadata của khung hình từ PostgreSQL. Ví dụ:
+•	Kết nối CSDL (dùng psycopg2 hoặc sqlalchemy).
+•	Hàm get_frame_info(video_id, frame_idx) trả về frame_path, pts_time tương ứng.
+•	(Hoặc) Hàm lấy thông tin theo frame_id nếu lưu frame_id chung cho payload.
+•	search_single.py: Module xử lý truy vấn đơn:
+•	Hàm search_single_moment(query_text, top_k):
+a.	Tiền xử lý query 
+b.	Tạo vector từ query_text.
+c.	Gọi qdrant_utils.search_frames(vector, top_k).
+d.	Object re-ranking
+e.	Với từng kết quả, gọi postgres_utils.get_frame_info(...) để lấy path và time.
+f.	Trả danh sách kết quả định dạng mong muốn.
+•	search_chain.py: Module xử lý truy vấn chuỗi:
+•	Hàm search_sequence_moments(query_texts, top_k_chains):
+a.	Tạo vector cho từng câu mô tả.
+b.	Khởi tạo danh sách candidate_chains rỗng.
+c.	Tìm top-k khung cho query_texts[0] (dùng như hàm trên).
+d.	Với i từ 2 đến n (chỉ số câu thứ i):
+e.	Tạo danh sách mới new_chains.
+f.	Với mỗi chuỗi hiện tại trong candidate_chains (ban đầu từ i=1 là các khung đơn):
+	Lấy video_id, frame_idx cuối cùng của chuỗi.
+	Gọi search_frames(vector_i, top_k2, filter={"video_id":vid, "frame_idx>= last_idx+1"}).
+	Với mỗi kết quả trả về, tạo chuỗi mới nối vào chuỗi hiện tại và cộng điểm. Thêm vào new_chains.
+g.	Cập nhật candidate_chains = new_chains, lọc giữ top_k_chains chuỗi theo điểm.
+h.	Sau khi chạy hết n câu, với mỗi chuỗi trong candidate_chains, gọi get_frame_info cho từng khung để bổ sung path và time.
+i.	Trả top_k_chains chuỗi.
+•	main.py (hoặc run_query.py): Script chính để chạy local. Nội dung:
+•	Đọc số lượng khoảnh khắc n và các câu mô tả từ input (có thể qua input() hoặc tham số dòng lệnh).
+•	Nếu n == 1, gọi search_single.search_single_moment(...) và hiển thị kết quả.
+•	Nếu n > 1, gọi search_chain.search_sequence_moments(...) và in ra các chuỗi kết quả.
+•	Xử lý exception, hiển thị thân thiện.
+Ngoài ra, có thể có thêm các file nhỏ hoặc tiện ích khác nếu cần, như: - embedder.py: Khởi tạo mô hình embedding và hàm get_text_embedding(text).
+- logging_utils.py: Nếu muốn log các truy vấn, thời gian, vv.
+Tuy nhiên ban đầu ưu tiên đơn giản, có thể gom chung trong các module trên.
+Tóm tắt giao diện kết quả
+Sau khi chạy pipeline, output có thể ở dạng JSON hoặc in rõ. Ví dụ:
+Kết quả truy vấn đơn (top 3):
+1. video_id: 12, frame_idx: 345, path: /data/videos/12/frame_0345.jpg, time: 00:01:15.500, score: 0.87
+2. video_id:  5, frame_idx:  98, path: /data/videos/5/frame_0098.jpg,  time: 00:00:10.320, score: 0.85
+3. ...
+
+Kết quả chuỗi (top 2 chuỗi):
+Chuỗi 1:
+ - video_id: 3, frame_idx: 210, path: .../frame_0210.jpg, time: 00:00:42.100, score: 0.90
+ - video_id: 3, frame_idx: 450, path: .../frame_0450.jpg, time: 00:01:30.200, score: 0.88
+ - video_id: 3, frame_idx: 678, path: .../frame_0678.jpg, time: 00:02:13.800, score: 0.92
+Tổng score chuỗi: 2.70
+
+Chuỗi 2:
+ - video_id: 3, frame_idx: 200, ... (các khung tương ứng) ...
+Tổng score chuỗi: 2.65
+Mẫu trên thể hiện cách hiển thị thông tin.
+Kết luận: Pipeline này tận dụng Qdrant để tìm nhanh khung hình dựa trên embedding mô tả, dùng PostgreSQL để lấy metadata, và lặp ghép chuỗi để xử lý truy vấn tuần tự. Các file mã nguồn như trên hỗ trợ rõ trách nhiệm, dễ bảo trì và phát triển thêm (như sau có thể tích hợp FastAPI/Flask lên web).
+________________________________________
